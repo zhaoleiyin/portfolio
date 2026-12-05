@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aurai — Product walkthrough · Zhaolei Yin</title>
+  <meta name="description" content="A walkthrough of Aurai, an iOS wardrobe app that decides what to wear for you." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+  <!-- Aurai 介绍视频的独立播放页。About 里的 "Aurai" 链接到这里。
+       单独成页而不是弹层：面试时不能投屏的话，把这个网址发给对方就能直接看。
+       视频是 H.264（原片是 HEVC，Chrome / Firefox 不一定能播），带中文旁白。 -->
+  <style>
+    :root { color-scheme: dark; }
+    * { box-sizing: border-box; }
+    html, body { height: 100%; margin: 0; }
+    body {
+      background: #0a0a0a;
+      color: #fff;
+      font-family: "Geist", system-ui, -apple-system, "PingFang SC", sans-serif;
+      display: flex;
+      flex-direction: column;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 16px;
+      padding: 20px clamp(16px, 4vw, 48px);
+      font-family: "IBM Plex Mono", ui-monospace, monospace;
+      font-size: 13px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+    header a { color: #fff; text-decoration: none; }
+    header a:hover, header a:focus-visible { text-decoration: underline; text-underline-offset: 4px; }
+    header span { color: rgba(255, 255, 255, 0.55); }
+    main {
+      flex: 1;
+      min-height: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0 16px 24px;
+    }
+    /* 竖屏录屏（720×1556）：高度跟着视口走，任何屏幕上都能完整看到，不用滚动 */
+    video {
+      display: block;
+      height: 100%;
+      max-height: calc(100vh - 96px);
+      max-height: calc(100dvh - 96px);
+      max-width: 100%;
+      aspect-ratio: 720 / 1556;
+      border-radius: 20px;
+      background: #111;
+      outline: 1px solid rgba(255, 255, 255, 0.12);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <a href="/#about">&larr; Zhaolei Yin</a>
+    <span>Aurai &middot; Product walkthrough &middot; 2:28</span>
+  </header>
+  <main>
+    <video
+      src="assets/work/aurai/intro.mp4"
+      poster="assets/work/aurai/poster.jpg"
+      controls
+      playsinline
+      preload="metadata"
+      aria-label="Aurai product walkthrough with Chinese voiceover"
+    ></video>
+  </main>
+</body>
+</html>
