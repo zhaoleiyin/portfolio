@@ -70,9 +70,11 @@
 /* 字号只在 About 这一块小一档：加了 Aurai 那段之后文字块变成三段，
    原来的 2.6vw 会让整块超过 100vh（.about-inner 是 align-items:center，
    超出后上下都被 .about 的 overflow:hidden 切掉）。降到 2.2vw 让三段
-   完整落在一屏内，正文层级仍然靠字重和颜色区分，不动其它区块 */
+   完整落在一屏内，正文层级仍然靠字重和颜色区分，不动其它区块。
+   2026-12 第三段加上 Nom First 后多了两行，再降到 1.9vw：
+   文字块底边必须高于下方 Work 区块盖上来的位置（约 79vh）*/
 .about-lead {
-  font-size: clamp(21px, 2.2vw, 40px);
+  font-size: clamp(21px, 1.9vw, 40px);
   line-height: 1.3;
   font-weight: 500;
   letter-spacing: 0.002em;
@@ -80,7 +82,7 @@
 }
 .about-sub {
   margin-top: 1.2em;
-  font-size: clamp(21px, 2.2vw, 40px);
+  font-size: clamp(21px, 1.9vw, 40px);
   line-height: 1.3;
   font-weight: 500;
   color: #777772;
